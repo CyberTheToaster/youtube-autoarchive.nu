@@ -8,3 +8,6 @@ Nushell tool to automatically download a channel's videos at a given interval.
 
 ```nushell
 run-autoarchiver.nu <channel_url> <attempt_interval>
+```
+
+Dependencies: ``yt-dlp``
