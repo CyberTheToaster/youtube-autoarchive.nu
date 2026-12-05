@@ -23,6 +23,9 @@ export def backup-most-recent [
 export def "validate channel-url" [
     channel_url: string # Youtube Channel URL to validate
     span: record<start: int,end: int>
+]: [
+    nothing -> nothing,
+    nothing -> error
 ] {
     if (($channel_url | find --regex '(?:"https?:\/\/)?(www\.)?youtube\.com\/(channel\/UC[\w-]{21}[AQgw]|(c\/|user\/)?[\w@-]+)') == null) {
         error make {
@@ -34,5 +37,3 @@ export def "validate channel-url" [
         }
     } 
 }
-
-# export def "validate attempt_interval" []
