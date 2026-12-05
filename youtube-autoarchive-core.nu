@@ -20,3 +20,19 @@ export def backup-most-recent [
     let most_recent_video: string = $video_table | get videoURL.0 --optional;
     yt-dlp --sleep-interval 5 --max-sleep-interval 10 $most_recent_video;
 }
+export def "validate channel-url" [
+    channel_url: string # Youtube Channel URL to validate
+    span: record<start: int,end: int>
+] {
+    if (($channel_url | find --regex '(?:"https?:\/\/)?(www\.)?youtube\.com\/(channel\/UC[\w-]{21}[AQgw]|(c\/|user\/)?[\w@-]+)') == null) {
+        error make {
+            code: 'autoarchiver::validation::invalid_channel_url'
+            msg: 'The provided Channel URL is invalid.'
+            labels: [
+                {text: "Not a valid Channel URL" span: $span}
+            ]
+        }
+    } 
+}
+
+# export def "validate attempt_interval" []
