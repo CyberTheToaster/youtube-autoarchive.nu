@@ -1,5 +1,5 @@
 use youtube-autoarchive-core.nu *
-def main [
+export def main [
     channel_url: string # Url of the request channel to autoarchive.
     attempt_interval: duration # Time between server contact attempts.
 ]: nothing -> nothing {
