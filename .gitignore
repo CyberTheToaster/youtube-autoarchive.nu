@@ -1,1 +1,3 @@
 testing/*
+# Symbolic Link to config file (for convenience)
+config.nu
