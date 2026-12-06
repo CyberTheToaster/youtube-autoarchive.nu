@@ -1,6 +1,6 @@
 {
     name: youtube-autoarchiver
-    type: module
+    type: custom
     version: 0.2.0
     description: "Nushell module to automatically download a specified channel's most recent video at a given interval"
     license: AGPL-3.0
