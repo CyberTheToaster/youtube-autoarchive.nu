@@ -2,7 +2,8 @@
 
 Nushell tool to automatically download a channel's videos at a given interval.
 
-> [!WARNING] This is for now a passion project and I do not promise any of this is suitable for a production environment.
+> [!WARNING] 
+> This is for now a passion project and I do not promise any of this is suitable for a production environment.
 ## Installation
 ### Any Platform:
 #### Git
